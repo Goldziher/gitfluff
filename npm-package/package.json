@@ -30,7 +30,7 @@
   "author": "Na'aman Hirschfeld <nhirschfeld@gmail.com>",
   "dependencies": {
     "adm-zip": "^0.6.1",
-    "tar": "^7.5.22"
+    "tar": "^8.0.2"
   },
   "packageManager": "pnpm@12.16.1"
 }
